@@ -39,42 +39,49 @@ body {
     gap: 15px;
 }
 .g3 {
-   grid-template-areas:
+    display: grid; 
+    height: 400px; 
+    grid-template-areas:
        "header header header header"
-       "aside articles main"
-       "aside featured"
+       "aside main main main"
+       "aside main main main"
        "footer footer footer footer";
-   grid-template-rows: 1fr 3fr 1fr;
+    grid-template-rows: 0.5fr 3fr 2fr 0.5fr;
+    grid-template-columns: 1fr 3fr;
+    gap: 10px; 
 }
-.inside {
-    display: grid;
+
+.inside main {
+   display: grid;
+    grid-template-areas: "articles articles articles"
+                         "features features features";
     grid-template-columns: repeat(3, 1fr);
-    grid-template-rows: repeat(2, 100px);
-    gap: 20px; 
-}
+    grid-template-rows: 3fr 1fr ; 
+} 
 
 header {
    grid-area: header;
-   background-color: #89f9dc;
+   background-color: #95c5ce;
 }
 main {
    grid-area: main; 
-   background-color: pink;
+   gap: 10px;
 }
-
-featured {
-    background-color: aliceblue; 
-}
-articles {
+.articles {
     background-color: aquamarine;
+    grid-column: span 3;
+}
+.featured {
+    background-color: rgb(251, 251, 199);
+    grid-column: span 3; 
 }
 aside {
    grid-area: aside;
-   background-color: #9d89f9;
+   background-color: pink;
 }
 footer {
    grid-area: footer;
-   background-color: bisque;
+   background-color: lightgray;
 }
 
 
