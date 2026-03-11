@@ -64,7 +64,70 @@ header ul {
 nav li {
     margin: 0 1em;
 }
+.event-block {
+    box-shadow: 6px 6px 14px rgba(146, 146, 146, 0.5);
+}
+section {
+    display: grid;
+       grid-template-areas:
+       "featured"
+       "event-block event-block "
+       "footer";
+    grid-template-columns: 1fr;
+    grid-template-rows: 1fr auto auto auto;
+    gap:25px; 
+    max-width:1200px; 
+}
+.picture img{
+    width:620px;
+    height: auto;
+}
+.little .words, .little .words span, .little .words p {
+    text-align: center;
+}
+.words span {
+    font-style: italic;
+    color: grey;
+    justify-items: center;
+}
+.event-block .words h2 {
+    display: grid;
+    grid-template-rows: repeat(1fr,auto) ;
+
+    align-items: center;
+}
+.featured {
+    display: grid;
+    grid-template-areas:
+        "picture words";
+    grid-template-rows: 1fr ;
+    grid-template-columns: 1fr 1fr;
+    align-items: stretch;
+    gap: 15px;
+}
+.little img {
+    width:380px;
+}
+.little .words {
+    display: grid;
+    padding: 30px;;
+}
+.little {
+    display: grid;
+        grid-template-areas:
+        "event-block event-block"
+        "event-block event-block";
+        grid-template-columns: 1fr 1fr 1fr;
+        gap: 30px;
+        justify-content: start;
+}
+.event-block .words {
+    display: grid;
+    justify-items: stretch; 
+}
 footer {
+    display: grid;
+    grid-template-columns: span 3;
     text-align: center;
     background-color: #D9D9D9;
     padding: 20px;

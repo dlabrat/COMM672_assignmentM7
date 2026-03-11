@@ -74,6 +74,7 @@ main {
 .featured {
     background-color: rgb(251, 251, 199);
     grid-column: span 3; 
+    justify-items: center;
 }
 aside {
    grid-area: aside;
